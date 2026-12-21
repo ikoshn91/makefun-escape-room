@@ -1,0 +1,1 @@
+{"description":"Kuil Nusantara — a bright 2D escape room in a sunlit Nusantara temple. A make.fun bounty entry.","name":"kuil-nusantara","private":true,"scripts":{"build":"node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
